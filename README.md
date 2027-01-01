@@ -1,5 +1,7 @@
 # A sharp growth bound for abelian-square types under odd dilations
 
+A [second paper](SparseGaps.md) proves the conjectured endpoint for sparse zeros and for a separate local balance condition. The [Lean proof](SparseGaps.lean) uses the same model and projection lemma.
+
 Let $w$ be a binary circular word with $r$ ones and $s$ zeros. A factor may wrap around the circle and has length at most $r+s$. An abelian square has two consecutive halves with equal letter counts. Its **type** is the pair $(x,y)$ counting ones and zeros in one half. Write $N(w)$ for the number of distinct nonempty types. Let $D_a w$ replace each one by $a$ consecutive ones and leave the zeros unchanged.
 
 **Theorem.** Suppose $r$ is odd and $s$ is positive and even. For every positive odd integer $a$,
