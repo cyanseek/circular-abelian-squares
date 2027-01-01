@@ -1,8 +1,14 @@
 # Abelian-square types on binary circles
 
-**[Up to eleven occurrences of one letter](Eleven.md).** On any odd binary circle of length $n$, if either letter occurs at most eleven times, at least $(n-1)/2$ nonempty types occur. There is no restriction on the other count. This extends [Schubr, Proposition 11.1](https://research.luminaryoddities.org/LO-2026-0325/v/1/files/Abelian_Square_Type_Prefixes.pdf#page=11) from seven to eleven. [Connecting rows](RowCuts.md) suffices through ten. At eleven, rows can disconnect. [Counting repeated coordinates](Eleven.md#repeats-in-the-rows) still gives the required bound.
+**[Up to twelve occurrences of one letter](Twelve.md).** On any odd binary circle of length $n$, if either letter occurs at most twelve times, at least $(n-1)/2$ nonempty types occur. There is no restriction on the other count. This extends [Schubr, Proposition 11.1](https://research.luminaryoddities.org/LO-2026-0325/v/1/files/Abelian_Square_Type_Prefixes.pdf#page=11) from seven to twelve. [Connecting rows](RowCuts.md) suffices through ten. At eleven, rows can disconnect. [Counting repeated coordinates](Eleven.md#repeats-in-the-rows) still gives the required bound. At twelve, the last row shares a coordinate with an earlier row and [a parity constraint](Twelve.md#parity-restrictions-on-the-integer-queries) controls the rest.
 
-The proofs of the reductions are in [RowCuts.lean](RowCuts.lean) and [Eleven.lean](Eleven.lean). The [30 decisions for row cuts](RowCuts.tsv) and [7 decisions on repeated coordinates](Eleven.tsv) use external integer solvers. Reproduce them with [check_rows.py](check_rows.py) and [check_eleven.py](check_eleven.py).
+The reductions use Lean. The 44 unbounded integer decisions use external solvers.
+
+| Occurrences | Lean reduction | External decisions | Reproduce |
+|---|---|---|---|
+| Through ten | [RowCuts](RowCuts.lean) | [30](RowCuts.tsv) | [check_rows.py](check_rows.py) |
+| Eleven | [Eleven](Eleven.lean) | [7](Eleven.tsv) | [check_eleven.py](check_eleven.py) |
+| Twelve | [Twelve](Twelve.lean) | [7](Twelve.tsv) | [check_twelve.py](check_twelve.py) |
 
 **[A terminal-row theorem](Terminal.md).** For odd length and a positive even number of ones, the last row repeats a zero count from some earlier row. The closest such row may be almost the full height away. An [infinite family](Terminal.md#a-family-with-a-strict-margin) with both letter counts unbounded beats the endpoint by at least one. The [Lean proofs](Terminal.lean) need no external solver results. A [literal factor scan](check_terminal.py) tests the constructions and boundary cases.
 
