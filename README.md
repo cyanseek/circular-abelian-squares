@@ -1,5 +1,7 @@
 # A sharp growth bound for abelian-square types under odd dilations
 
+[Coprime strides](CoprimeStride.md) preserve the total count when the block counts differ by at most one. The [Lean proof](CoprimeStride.lean) works for even and odd lengths. It also gives a transfer for isolated letters. The number of types at a particular half-length can change.
+
 [Isolated letters](IsolatedLetters.md) give another family satisfying the conjectured endpoint. If one letter is isolated and the other occurs $t$ more times, it suffices that $t$ is 1, 3 or 5. A parity criterion also works for arbitrarily large positive odd $t$. The [proof in Lean](IsolatedLetters.lean) uses no finite search.
 
 [Exact counts for two odd multipliers](OddScaling.md) now give every such count from just three measurements of the initial word. The [Lean file](OddScaling.lean) also proves invariance of the connected components of the type graph.
