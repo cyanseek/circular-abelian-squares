@@ -1,5 +1,7 @@
 # A sharp growth bound for abelian-square types under odd dilations
 
+[Exact counts for two odd multipliers](OddScaling.md) now give every such count from just three measurements of the initial word. The [Lean file](OddScaling.lean) also proves invariance of the connected components of the type graph.
+
 A [second paper](SparseGaps.md) proves the conjectured endpoint for sparse zeros and for a separate local balance condition. The [Lean proof](SparseGaps.lean) uses the same model and projection lemma.
 
 Let $w$ be a binary circular word with $r$ ones and $s$ zeros. A factor may wrap around the circle and has length at most $r+s$. An abelian square has two consecutive halves with equal letter counts. Its **type** is the pair $(x,y)$ counting ones and zeros in one half. Write $N(w)$ for the number of distinct nonempty types. Let $D_a w$ replace each one by $a$ consecutive ones and leave the zeros unchanged.
