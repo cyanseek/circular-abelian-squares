@@ -144,6 +144,8 @@ python -B check_rows.py --solver z3 --size 2 3 4 5 6 7 8 9 10 --dump queries
 python -B check_rows.py --solver cvc5 --size 2 3 4 5 6 7 8 9 10
 ~~~
 
+Both Z3 and cvc5 returned unsatisfiable for all 30 formulas. The two solvers used byte-identical inputs. This cross-check tests the decision step. They share the same generator.
+
 Use `--skip-literal` to omit the direct factor comparisons, and `--only r10-to5-cut345` to replay the central cut alone. The program requires the solver result to be unsatisfiable for every selected case. The query hashes refer to exact bytes with LF endings in the indicated Z3 version.
 
 The proof and programs were developed using OpenAI Codex (GPT-6.3 Astra).

@@ -1,6 +1,8 @@
 # Abelian-square types on binary circles
 
-**[Up to ten occurrences of one letter](RowCuts.md).** On any odd binary circle of length $n$, if either letter occurs at most ten times, at least $(n-1)/2$ nonempty types occur. This extends the range of [Schubr, Proposition 11.1](https://research.luminaryoddities.org/LO-2026-0325/v/1/files/Abelian_Square_Type_Prefixes.pdf#page=11) from seven to ten. The [Lean reduction](RowCuts.lean) and [unbounded integer checks](check_rows.py) have separate roles. The [30 solver results](RowCuts.tsv) are external to the Lean kernel. The intersection graph can disconnect at eleven, even when the inequality holds.
+**[Up to eleven occurrences of one letter](Eleven.md).** On any odd binary circle of length $n$, if either letter occurs at most eleven times, at least $(n-1)/2$ nonempty types occur. There is no restriction on the other count. This extends [Schubr, Proposition 11.1](https://research.luminaryoddities.org/LO-2026-0325/v/1/files/Abelian_Square_Type_Prefixes.pdf#page=11) from seven to eleven. [Connecting rows](RowCuts.md) suffices through ten. At eleven, rows can disconnect. [Counting repeated coordinates](Eleven.md#repeats-in-the-rows) still gives the required bound.
+
+The proofs of the reductions are in [RowCuts.lean](RowCuts.lean) and [Eleven.lean](Eleven.lean). The [30 decisions for row cuts](RowCuts.tsv) and [7 decisions on repeated coordinates](Eleven.tsv) use external integer solvers. Reproduce them with [check_rows.py](check_rows.py) and [check_eleven.py](check_eleven.py).
 
 [Coprime strides](CoprimeStride.md) preserve the total count when the block counts differ by at most one. The [Lean proof](CoprimeStride.lean) works for even and odd lengths. It also gives a transfer for isolated letters. The number of types at a particular half-length can change.
 
