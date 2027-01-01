@@ -4,6 +4,8 @@
 
 The proofs of the reductions are in [RowCuts.lean](RowCuts.lean) and [Eleven.lean](Eleven.lean). The [30 decisions for row cuts](RowCuts.tsv) and [7 decisions on repeated coordinates](Eleven.tsv) use external integer solvers. Reproduce them with [check_rows.py](check_rows.py) and [check_eleven.py](check_eleven.py).
 
+**[A terminal-row theorem](Terminal.md).** For odd length and a positive even number of ones, the last row repeats a zero count from some earlier row. The closest such row may be almost the full height away. An [infinite family](Terminal.md#a-family-with-a-strict-margin) with both letter counts unbounded beats the endpoint by at least one. The [Lean proofs](Terminal.lean) need no external solver results. A [literal factor scan](check_terminal.py) tests the constructions and boundary cases.
+
 [Coprime strides](CoprimeStride.md) preserve the total count when the block counts differ by at most one. The [Lean proof](CoprimeStride.lean) works for even and odd lengths. It also gives a transfer for isolated letters. The number of types at a particular half-length can change.
 
 [Isolated letters](IsolatedLetters.md) give another family satisfying the conjectured endpoint. If one letter is isolated and the other occurs $t$ more times, it suffices that $t$ is 1, 3 or 5. A parity criterion also works for arbitrarily large positive odd $t$. The [proof in Lean](IsolatedLetters.lean) uses no finite search.
